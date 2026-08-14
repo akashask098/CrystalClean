@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crystal Cleaning | Premium Deep Cleaning Services</title>
+    <meta name="description" content="Book professional deep cleaning services for your house, sofa, and water tank with Crystal Cleaning.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class='bx bx-water'></i>
+                Crystal Cleaning
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#why-us">Why Us</a></li>
+            </ul>
+            <a href="#book" class="btn btn-primary nav-btn">Book Now</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: url('assets/hero.jpg');"></div>
+            <div class="slide" style="background-image: url('assets/house.jpg');"></div>
+            <div class="slide" style="background-image: url('assets/sofa.jpg');"></div>
+            <div class="slide" style="background-image: url('assets/tank.jpg');"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Experience Crystal Clear Cleanliness.</h1>
+                <p>Premium deep cleaning services for your home, furniture, and water systems. Professional, reliable, and pristine.</p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-secondary">Explore Services</a>
+                    <a href="#book" class="btn btn-primary">Book a Service</a>
+                </div>
+            </div>
+            <div class="hero-form-container glassmorphism" id="book">
+                <h2>Quick Booking</h2>
+                <form id="booking-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="+1 (555) 000-0000" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Select Service</label>
+                        <div class="select-wrapper">
+                            <select id="service" required>
+                                <option value="" disabled selected>Choose a service...</option>
+                                <option value="house">House Deep Cleaning</option>
+                                <option value="sofa">Sofa & Upholstery Cleaning</option>
+                                <option value="tank">Water Tank Cleaning</option>
+                            </select>
+                            <i class='bx bx-chevron-down'></i>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" required>
+                    </div>
+                    <button type="submit" class="btn btn-submit">Confirm Booking</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+        <div class="section-header">
+            <h2>Our Premium Services</h2>
+            <p>We use top-tier equipment and eco-friendly products to deliver unmatched results.</p>
+        </div>
+        <div class="services-grid">
+            
+            <!-- Service 1 -->
+            <div class="service-card">
+                <div class="service-img">
+                    <img src="assets/house.jpg" alt="House Deep Cleaning">
+                    <div class="service-icon"><i class='bx bx-home-heart'></i></div>
+                </div>
+                <div class="service-info">
+                    <h3>House Deep Cleaning</h3>
+                    <p>Comprehensive top-to-bottom cleaning of your entire home, ensuring every corner shines.</p>
+                    <a href="#book" class="service-link" data-service="house">Book This <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-card">
+                <div class="service-img">
+                    <img src="assets/sofa.jpg" alt="Sofa Cleaning">
+                    <div class="service-icon"><i class='bx bx-chair'></i></div>
+                </div>
+                <div class="service-info">
+                    <h3>Sofa & Upholstery</h3>
+                    <p>Advanced steam extraction removes deep-seated dirt, stains, and allergens from your furniture.</p>
+                    <a href="#book" class="service-link" data-service="sofa">Book This <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-card">
+                <div class="service-img">
+                    <img src="assets/tank.jpg" alt="Water Tank Cleaning">
+                    <div class="service-icon"><i class='bx bx-droplet'></i></div>
+                </div>
+                <div class="service-info">
+                    <h3>Water Tank Cleaning</h3>
+                    <p>Hygienic and thorough water tank sanitization to ensure safe and clean water for your family.</p>
+                    <a href="#book" class="service-link" data-service="tank">Book This <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="why-us section bg-light">
+        <div class="section-header">
+            <h2>Why Choose Crystal Cleaning?</h2>
+            <p>We stand out because we care about the details.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-box">
+                <div class="feature-icon"><i class='bx bx-badge-check'></i></div>
+                <h4>Trained Professionals</h4>
+                <p>Our team consists of background-checked, highly trained cleaning experts.</p>
+            </div>
+            <div class="feature-box">
+                <div class="feature-icon"><i class='bx bx-leaf'></i></div>
+                <h4>Eco-Friendly</h4>
+                <p>We use safe, non-toxic cleaning agents that are tough on dirt but safe for your family.</p>
+            </div>
+            <div class="feature-box">
+                <div class="feature-icon"><i class='bx bx-diamond'></i></div>
+                <h4>100% Satisfaction</h4>
+                <p>If you're not fully satisfied, we'll re-clean the area at no additional cost.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <i class='bx bx-water'></i>
+                    Crystal Cleaning
+                </a>
+                <p>Making your world a cleaner, brighter place. One space at a time.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#why-us">Why Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p><i class='bx bx-phone'></i> +1 (555) 123-4567</p>
+                <p><i class='bx bx-envelope'></i> hello@crystalcleaning.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Crystal Cleaning. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
